@@ -1,0 +1,20 @@
+{
+  "name": "示例 · Shift+Tab 演示宏",
+  "bindings": {
+    "left": "mouse:left",
+    "right": "mouse:right",
+    "middle": "g-shift",
+    "back": "f8",
+    "forward": "macro:00020000",
+    "dpi": "ctrl",
+    "g+left": "mouse:left",
+    "g+right": "mouse:right",
+    "g+middle": "g-shift",
+    "g+back": "f9",
+    "g+forward": "f10",
+    "g+dpi": "ctrl"
+  },
+  "macro_hashes": {
+    "0002": "efcb53b7ed388c3a1ee268ded413c8534181a0b74dafc938e5c60bc16778be50"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "示例 · 标准导航与 DPI 循环（未实测）",
+  "bindings": {
+    "left": "mouse:left",
+    "right": "mouse:right",
+    "middle": "mouse:middle",
+    "back": "mouse:back",
+    "forward": "mouse:forward",
+    "dpi": "func:dpi-cycle",
+    "g+left": "mouse:left",
+    "g+right": "mouse:right",
+    "g+middle": "mouse:middle",
+    "g+back": "mouse:back",
+    "g+forward": "mouse:forward",
+    "g+dpi": "func:dpi-cycle"
+  },
+  "macro_hashes": {}
+}

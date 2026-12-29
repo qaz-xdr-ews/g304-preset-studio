@@ -1,0 +1,18 @@
+{
+  "name": "示例 · Shift+Tab 组合键",
+  "bindings": {
+    "left": "mouse:left",
+    "right": "mouse:right",
+    "middle": "g-shift",
+    "back": "f8",
+    "forward": "shift+tab",
+    "dpi": "ctrl",
+    "g+left": "mouse:left",
+    "g+right": "mouse:right",
+    "g+middle": "g-shift",
+    "g+back": "f9",
+    "g+forward": "f10",
+    "g+dpi": "ctrl"
+  },
+  "macro_hashes": {}
+}
